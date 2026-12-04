@@ -2251,14 +2251,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/libmpv2/libmpv2-6.0.1.crate",
-        "sha256": "a8d04f1b5e14cd038b2d64bde8b4ca71006c45670790f50344b6ced4337c5d7c",
-        "dest": "cargo/vendor/libmpv2-6.0.1"
+        "url": "https://static.crates.io/crates/libmpv2/libmpv2-7.0.0.crate",
+        "sha256": "89e81e632a25ec5101179af42617be2de51fbd2e98a75e9f5bc1eaf1680257ed",
+        "dest": "cargo/vendor/libmpv2-7.0.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"a8d04f1b5e14cd038b2d64bde8b4ca71006c45670790f50344b6ced4337c5d7c\", \"files\": {}}",
-        "dest": "cargo/vendor/libmpv2-6.0.1",
+        "contents": "{\"package\": \"89e81e632a25ec5101179af42617be2de51fbd2e98a75e9f5bc1eaf1680257ed\", \"files\": {}}",
+        "dest": "cargo/vendor/libmpv2-7.0.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
