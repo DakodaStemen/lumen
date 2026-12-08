@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Dependency sweep (2026-12-07): `cargo update` (clears RUSTSEC-2026-0649 and RUSTSEC-2026-0650 in
+  `serde_json`, moves `libmpv2` to 7.0.1 and `sha2` off a yanked release), Flatpak cargo sources
+  regenerated, CI actions bumped (`taiki-e/install-action` 2.90.16, `actions/download-artifact` 8.0.2),
+  all still pinned by commit SHA. No product code changes.
 - Engineering baseline (2026-11-03): `Makefile` (`help setup lint fmt test build ci`), `SECURITY.md`,
   PR and issue templates, `.editorconfig`, `.gitattributes`, markdownlint config, pre-commit config,
   `docs/adr/` with ADR-0001, a markdown lint job, job timeouts and concurrency in CI, and a
