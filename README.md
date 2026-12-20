@@ -111,7 +111,7 @@ output: HDR is shown tone-mapped to SDR because the video framebuffer is 8-bit R
 
 ## Build and run
 
-Lumen builds on Linux, Windows and macOS. Install a stable Rust toolchain, a C linker
+Lumen builds on Linux, Windows and macOS. Clone the repository, install Rust 1.88 or newer, a C linker
 and libmpv's development files, then `cargo run --release -- movie.mkv`.
 
 | OS | libmpv |
@@ -130,7 +130,8 @@ Streams need two optional programs on the `PATH`. Without them Lumen still plays
 direct links, but a Twitch or YouTube page will not open.
 
 ```sh
-sudo pacman -S streamlink yt-dlp
+sudo pacman -S streamlink yt-dlp      # Arch
+sudo apt install streamlink yt-dlp     # Debian, Ubuntu
 ```
 
 The tests also need `ffmpeg` on the `PATH`; they generate their own media and are

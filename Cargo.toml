@@ -5,7 +5,11 @@ edition = "2024"
 rust-version = "1.88"
 description = "Lumen: a native media player for Linux, built in Rust on libmpv."
 license = "MIT"
-repository = "https://github.com/DakodaStemen/lumen-rs"
+repository = "https://github.com/DakodaStemen/lumen"
+homepage = "https://github.com/DakodaStemen/lumen"
+readme = "README.md"
+keywords = ["media-player", "mpv", "egui", "video", "libmpv"]
+categories = ["multimedia::video", "gui"]
 
 [dependencies]
 anyhow = "1"

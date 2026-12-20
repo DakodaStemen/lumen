@@ -94,7 +94,7 @@ ABI compatibility and install replacement dependencies as needed. For Flatpak,
 change the mpv/FFmpeg modules and rebuild the manifest. Build Lumen against a
 replacement library with `cargo build --release --locked` (Windows: generate
 an MSVC import library as in `scripts/windows-libmpv.ps1`). Lumen source and
-`Cargo.lock` are available at https://github.com/DakodaStemen/lumen-rs; use the
+`Cargo.lock` are available at https://github.com/DakodaStemen/lumen; use the
 artifact's matching release commit. The LGPL Rust bindings are compiled into
 Lumen; use the matching locked crate sources from crates.io and rebuild the
 application to modify/relink those bindings.
